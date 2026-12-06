@@ -11,7 +11,7 @@ hooks that run on every session, MCP servers that run whatever version the
 registry serves today.
 
 ```
-$ npx skillguard ./repo-helper
+$ npx github:DushaneW/skillguard ./repo-helper
 
 skillguard  ./repo-helper
 2 files scanned
@@ -33,7 +33,29 @@ skillguard  ./repo-helper
 
 No dependencies. Node 20 or newer.
 
+## In Claude Code
+
+The repository is also a plugin marketplace:
+
+```
+/plugin marketplace add DushaneW/skillguard
+/plugin install skillguard@skillguard
+```
+
+Then ask Claude whether a skill, plugin or MCP config is safe before you
+install it, or to audit what you already have. The plugin's skill runs the
+bundled scanner and explains the findings.
+
 ## Usage
+
+Without installing anything:
+
+```sh
+npx github:DushaneW/skillguard ./my-skill
+```
+
+Or clone the repository and run `node bin/skillguard.js`, or `npm link` it to
+get a `skillguard` command:
 
 ```sh
 skillguard ./my-skill                      # a skill or plugin directory

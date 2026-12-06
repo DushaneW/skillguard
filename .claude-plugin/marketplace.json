@@ -1,0 +1,15 @@
+{
+  "name": "skillguard",
+  "owner": {
+    "name": "DushaneW"
+  },
+  "plugins": [
+    {
+      "name": "skillguard",
+      "source": "./",
+      "description": "Scan agent skills, plugins and MCP server configs for credential theft, prompt injection and risky permissions before you install them.",
+      "version": "0.1.0",
+      "category": "security"
+    }
+  ]
+}

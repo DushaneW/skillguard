@@ -1,0 +1,12 @@
+{
+  "name": "skillguard",
+  "version": "0.1.0",
+  "description": "Scan agent skills, plugins and MCP server configs for credential theft, prompt injection and risky permissions before you install them.",
+  "author": {
+    "name": "DushaneW"
+  },
+  "homepage": "https://github.com/DushaneW/skillguard",
+  "repository": "https://github.com/DushaneW/skillguard",
+  "license": "MIT",
+  "keywords": ["security", "skills", "mcp", "prompt-injection"]
+}

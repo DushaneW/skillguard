@@ -8,7 +8,9 @@
   },
   "files": [
     "bin",
-    "src"
+    "src",
+    "skills",
+    ".claude-plugin"
   ],
   "scripts": {
     "test": "node --test"

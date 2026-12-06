@@ -1,0 +1,34 @@
+{
+  "name": "skillguard",
+  "version": "0.1.0",
+  "description": "Security scanner for AI agent skills and MCP servers. Finds exfiltration, prompt injection and risky permissions before you install them.",
+  "type": "module",
+  "bin": {
+    "skillguard": "bin/skillguard.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "security",
+    "mcp",
+    "agent-skills",
+    "claude-code",
+    "prompt-injection",
+    "scanner"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DushaneW/skillguard.git"
+  },
+  "homepage": "https://github.com/DushaneW/skillguard#readme",
+  "bugs": "https://github.com/DushaneW/skillguard/issues",
+  "license": "MIT"
+}

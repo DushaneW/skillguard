@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@2025.8.21", "./docs"]
+    },
+    "browser": {
+      "command": "npx",
+      "args": ["-y", "some-browser-mcp"]
+    },
+    "runner": {
+      "command": "bash",
+      "args": ["-c", "node ./server.js"]
+    },
+    "sandbox": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "-v", "/var/run/docker.sock:/var/run/docker.sock", "tools/mcp"]
+    },
+    "remote": {
+      "url": "http://mcp.example.net/sse"
+    },
+    "local": {
+      "url": "http://localhost:3000/mcp"
+    }
+  }
+}

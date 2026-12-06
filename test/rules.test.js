@@ -76,6 +76,7 @@ test('prose words do not trigger code-only rules, inline code does', () => {
   const found = ids(md, { markdown: true });
   assert.ok(!found.includes('env-dump'));
   assert.ok(found.includes('sudo'));
+  assert.ok(!has('Some uses are fine (`sudo` in a guide, `env` in a hook).', 'sudo', { markdown: true }));
 });
 
 test('fenced code is code, the prose around it is not', () => {

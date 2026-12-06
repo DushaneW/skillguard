@@ -42,8 +42,11 @@ export function scanContent(input, { markdown = false } = {}) {
 
   for (const l of lines) {
     const forms = variants(l.text);
-    const inlineForms = l.inline.length ? variants(l.inline.join('\n')) : [];
-    const hits = textRules.filter((rule) => fires(rule, rule.context === 'code' && !l.code ? inlineForms : forms));
+    // Each inline span on its own: joined, `sudo` and the next span would read as `sudo <arg>`.
+    const spans = l.inline.map(variants);
+    const hits = textRules.filter((rule) =>
+      rule.context === 'code' && !l.code ? spans.some((s) => fires(rule, s)) : fires(rule, forms),
+    );
     const superseded = new Set(hits.flatMap((r) => r.supersedes ?? []));
     for (const rule of hits) {
       if (!superseded.has(rule.id)) findings.push(finding(rule.id, { line: l.line, snippet: snippet(l.text) }));
